@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=GameOverGUI
+comment0.text=\r\n\ GameOverGUI\ -\ Professional\ Game\ Over\ overlay\ with\ restart\ functionality.\r\n\ Displays\ when\ the\ ghost\ (red)\ catches\ Pac-Man\ (yellow).\r\n
+comment1.params=score
+comment1.target=GameOverGUI(int)
+comment1.text=\r\n\ Create\ a\ Game\ Over\ GUI\ with\ the\ player's\ final\ score.\r\n\ @param\ score\ The\ final\ score\ to\ display\r\n
+comment2.params=
+comment2.target=void\ createImage()
+comment3.params=panel\ centerX\ centerY
+comment3.target=void\ drawGhostScene(greenfoot.GreenfootImage,\ int,\ int)
+comment3.text=\r\n\ Draw\ the\ ghost\ catching\ pac-man\ scene\r\n
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=void\ updatePulse()
+comment6.params=
+comment6.target=void\ restartGame()
+numComments=7
